@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# System files and logs
+.DS_Store
+*.log
+
+# Default input, output and figure folders; only the input description is tracked
+/data/*
+!/data/README.md
+/figures_out/
