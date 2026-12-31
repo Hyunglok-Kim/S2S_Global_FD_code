@@ -1,0 +1,16 @@
+name: s2s-fd
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=2.0
+  - xarray>=2024.1
+  - pandas>=2.0
+  - scipy>=1.13
+  - scikit-learn>=1.5
+  - matplotlib>=3.9
+  - cartopy>=0.23
+  - netcdf4>=1.7
+  - eccodes
+  - cfgrib>=0.9.10
+  - tqdm>=4.66
