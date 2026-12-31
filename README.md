@@ -1,6 +1,6 @@
 # S2S_Global_FD_code
 
-Code for **"Subseasonal Forecasts Extend Early Warning of Global Flash Droughts Beyond Persistence"** (submitted to *Earth's Future*).
+Code for **"Subseasonal Forecasts Extend Early Warning of Global Flash Droughts Beyond Persistence"** 
 
 The code builds a flash-drought intensity index (FDII) from ECMWF subseasonal-to-seasonal (S2S) forecasts and ERA5-Land, verifies the forecasts for 2018–2025 against persistence and statistical benchmarks, runs the component-removal and groundwater experiments, and makes every figure of the paper and its Supporting Information.
 
